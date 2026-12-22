@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SkyPulse Weather</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h2>SkyPulse</h2>
+    <input type="text" id="search" placeholder="Search city...">
+    <button id="search-btn">Go</button>
+    <button id="unit-btn">C / F</button>
+  </header>
+
+  <nav>
+    <button id="tab-live">Live Weather</button>
+    <button id="tab-forecast">Forecast</button>
+    <button id="tab-saved">Saved Cities</button>
+  </nav>
+
+  <hr>
+
+  <!-- Tab 1: Live Weather -->
+  <div id="live-section">
+    <h3>Gurugram</h3>
+    <p>Temp: -- °C</p>
+    <p>Condition: --</p>
+    <p>Humidity: --% | Wind: -- km/h | UV: --</p>
+    <p>AQI: --</p>
+    <button id="pin-btn">Pin City</button>
+    <div>
+      <p>Advice: (waiting for data...)</p>
+    </div>
+  </div>
+
+  <!-- Tab 2: Forecast (hidden later with JS/CSS) -->
+  <div id="forecast-section">
+    <h3>Forecast</h3>
+    <button>Next 12 Hours</button>
+    <button>7 Days</button>
+    <p>Forecast cards go here...</p>
+  </div>
+
+  <!-- Tab 3: Saved Cities -->
+  <div id="saved-section">
+    <h3>Saved Cities</h3>
+    <p>No cities saved yet.</p>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

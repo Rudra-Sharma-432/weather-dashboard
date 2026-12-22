@@ -1,0 +1,33 @@
+body {
+  font-family: sans-serif;
+  background-color: #111827;
+  color: #f3f4f6;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+#live-section,
+#forecast-section,
+#saved-section {
+  border: 1px solid #374151;
+  padding: 15px;
+  margin-top: 15px;
+}
